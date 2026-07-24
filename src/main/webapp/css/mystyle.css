@@ -1,0 +1,13 @@
+.default {
+    background-color: #ADFF2F;
+    color: black;
+}
+
+.dark {
+    background-color: #32CD32;
+    color: white;
+}
+
+.dark a {
+    color: yellow;
+}
